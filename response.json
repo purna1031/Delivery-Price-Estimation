@@ -1,0 +1,30 @@
+
+{
+    "ticket_id": "DEL-20231014-003",
+    "user_id": "purna_ikkurthi",
+    "material_type": "standard",
+    "distance": 18.0,
+    "urgency": "standard",
+    "weight": 18.1,
+    "volume": 2.0,
+    "location_type": "urban",
+    "price_attempts": 0,
+    "base_price": 50.0,
+    "total_price": null,
+    "action_log": [],
+    "error_message": null
+  },
+{
+  "calculation_log": [
+    "User input received and ticket created.",
+    "Distance calculated via API: 18.0 km.",
+    "Material modifier applied for 'standard'.",
+    "Urgency multiplier applied for 'standard'.",
+    "Weight surcharge of $20.25 applied for 18.1kg.",
+    "Total price calculated: $70.25.",
+    "Notification sent via chatbot/SMS/email."
+  ],
+  "status": "Success",
+  "ticket_id": "D-8B9E2B",
+  "total_price": 70.25
+}
